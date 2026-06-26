@@ -1,0 +1,33 @@
+
+.navbar .container .navbar-nav .nav-item .nav-link{
+
+    color: white;
+}
+.navbar .container .navbar-nav .nav-item .nav-link:hover{
+
+    color: rgb(19, 92, 250);
+    text-decoration-line: underline;
+    text-underline-offset: 8px;
+}
+.logo-img{
+    height: 11vh;
+    width: 6vw;
+}
+
+.exercise img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.exercise .card {
+    border-radius: 20px;
+    overflow: hidden;
+    transition: .3s;
+    color: aliceblue;
+    background-color: black;
+}
+
+
+.exercise .card:hover {
+    transform: translateY(-10px);
+}

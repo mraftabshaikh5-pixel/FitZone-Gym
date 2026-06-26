@@ -1,0 +1,245 @@
+body{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+}
+.navbar .container .navbar-nav .nav-item .nav-link{
+
+    color: white;
+}
+.navbar .container .navbar-nav .nav-item .nav-link:hover{
+
+    color: rgb(19, 92, 250);
+    text-decoration-line: underline;
+    text-underline-offset: 8px;
+}
+
+.dropdown-menu .dropdown-item:hover{
+
+    background-color: #0077ff;
+    color: white;
+}
+
+.logo-img{
+    height: 11vh;
+    width: 6vw;
+}
+.about-section{
+    align-content: center;
+}
+
+
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+
+.price-card{
+
+    background:#171717;
+
+    color:white;
+
+    padding:35px 25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    height:100%;
+
+    position:relative;
+
+    transition:.4s ease;
+
+    border:1px solid #222;
+
+}
+
+
+
+.price-card h1{
+
+    color:#00bcd4;
+
+    font-size:45px;
+
+}
+
+
+
+.price-card ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:30px 0;
+
+}
+
+
+
+.price-card ul li{
+
+    margin:15px 0;
+
+    color:#ddd;
+
+}
+
+
+
+.price-card .btn{
+
+    background:#00bcd4;
+
+    color:white;
+
+    padding:10px 25px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+
+
+/* Hover Animation */
+
+.price-card:hover{
+
+    transform:translateY(-15px);
+
+    border-color:#00bcd4;
+
+    box-shadow:
+
+    0 0 20px #00bcd4,
+
+    0 0 50px rgba(0,188,212,.5);
+
+}
+
+
+
+.price-card:hover .btn{
+
+    background:white;
+
+    color:#00bcd4;
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+/* Recommended Card */
+
+.price-card.active{
+
+    border:2px solid #00bcd4;
+
+}
+
+
+
+.badge{
+
+    position:absolute;
+
+    top:-15px;
+
+    right:20px;
+
+    background:#00bcd4;
+
+    padding:8px 15px;
+
+    border-radius:20px;
+
+    color:white;
+}
+
+
+
+
+
+
+
+
+.contact iframe {
+    border-radius: 15px;
+}
+
+.card {
+    border-radius: 20px;
+}
+
+
+
+.btn-animation {
+    display: inline-block;
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background: transparent;
+    color: white;
+    text-decoration: none;
+    border-radius: 9px;
+    font-size: 16px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.4s ease-in;
+    z-index: 1;
+    border: 1px solid #0077ff;
+    color: #0077ff;
+}
+
+
+.btn-animation::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background: #0077ff;
+    transition: 0.4s ease-in;
+    z-index: -1;
+}
+
+
+.btn-animation:hover::before {
+    width: 100%;
+}
+
+
+.btn-animation:hover {
+    transform: scale(1.2);
+    color: white;
+}
+
+
+
+
+footer h3,
+footer h4 {
+    font-weight: 700;
+}
+
+footer .social-icons a{
+
+    background-color: #0077ff;
+    border-radius: 50px;
+
+}
